@@ -1,0 +1,35 @@
+# Binaries
+bin/
+/bin/
+/server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage output
+*.test
+*.out
+coverage.html
+
+# Go workspace and vendor (remove the vendor line if you commit vendored dependencies)
+go.work
+go.work.sum
+vendor/
+
+# Local data files created by the app (see DATA_FILE in cmd/server/main.go)
+data/
+*.tmp
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Editors and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
